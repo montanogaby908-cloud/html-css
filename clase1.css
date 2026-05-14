@@ -1,0 +1,66 @@
+/*Llamar a un elemento por su ID*/
+#titulo-principal{
+    color: blue;
+    font-size: 30px;
+}
+
+/*Llamar a un elemento por clase*/
+.subtitulo{
+    color: green;
+    font-size: 30px;
+}
+
+/*Llamar a un elemento por su etiqueta*/
+h2{
+    color: red;
+    font-size: 30px;
+}
+
+li{
+    color: #0000; /*Negro*/
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    list-style-type: square;
+}
+
+.faltante{
+    color: red;
+}
+
+.ingrediente{
+    color: green;
+}
+
+#ingrediente-importante{
+    color: teal;
+    font-weight: bold;
+    font-size: 40px;
+}
+/*
+
+    <ul class="receta" id="receta-pan">
+        <li class="ingrediente">Levadura</li>
+        <li class="ingrediente">Sal</li>
+        <li class="ingrediente">Azucar</li>
+        <li class="ingrediente">Harina</li>
+        <li class="ingrediente">Miel</li>
+        <li class="faltante" id="falta">Polvo de hornear</li>
+    </ul>
+    */
+    p{
+        color: teal;
+        background-color: blueviolet;
+        font: bold;
+        font-family: 'Times New Roman', Times, serif;
+        display: flexbox;
+        width: 300px;
+        height: 100;
+        x: calc(50px+100);
+        y: calc(50px+100);
+        margin: auto;
+        padding: 0;
+        box-sizing: border-box;
+        text-align: center;
+        text-decoration: solid;
+        overflow-wrap: break-word;
+    }
